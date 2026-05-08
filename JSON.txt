@@ -1,0 +1,27 @@
+[
+ {
+  "Cartao": "6035740424230388",
+  "Placa": "IZU5J46",
+  "Modelo": "SAVEIRO - 2020",
+  "Responsavel": "GESTOR FROTA",
+  "Data\/Hora": "30\/05\/2023 06:03",2023-07-04 16:39:13
+  "Transacao": 849846519,
+  "Tipo": "COMPRA",
+  "Motorista": "ICARO BALDUINO PEREIRA DA SILVA",
+  "Matricula": 644,
+  "Estabelecimento": "POSTO GAUCHAO",
+  "Cidade": "FONTOURA XAVIER - RS",
+  "Quilometragem": 73900,
+  "Horas": 0,
+  "Servico": "GASOLINA COMUM",
+  "Valor": 187.88,
+  "Km Rodados": 468,
+  "Horas Trabalhadas": 0,
+  "Litros": 35.85,
+  "Km\/litro": 13.05,
+  "Litros\/Hora": 0,
+  "Valor\/Litro": 5.24,
+  "InformacaoAdicional1Veiculo": "382",
+  "InformacaoAdicional2Veiculo": "FONTOURA XAVIER\/RS",
+  "InformacaoAdicional3Veiculo": "FONTOURA XAVIER (MATRIZ)"
+ }

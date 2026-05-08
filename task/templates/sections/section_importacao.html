@@ -1,0 +1,85 @@
+    <div class="content" style="display: auto;">
+        <h1>Importações</h1>
+        <button type="button" id="incluirRelatorio" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            Importar XLSX
+        </button>
+        <button type="button" id="renomearXML" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#xmlRenameModal">
+            Renomear XML
+        </button>
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Importar arquivo
+                </h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="containerForm">
+                        <form style="background-color: white;" action="{% url 'import_view' %}" method="post" enctype="multipart/form-data">
+                            {% csrf_token %}
+                            <p>A campo de competência deve ser preenchido da seguinte forma: mmaaaa. Ex: 032023, para a competência março de 2023</p>
+                            <p>O campo de referencia deve ser preenchido da seguinte forma: primeiro dia (1 ou 2 dígitos) + último dia (2 dígitos) + mês (2 dígitos) + ano (4 dígitos)</p>
+                            {{ form.as_p }}
+                            <button type="submit">Importar</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="modal fade" id="xmlRenameModal" tabindex="-1" aria-labelledby="xmlRenameModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Importar arquivo
+                </h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="containerForm">
+                        <form style="background-color: white;" action="{% url 'import_xml' %}" method="post" enctype="multipart/form-data">
+                            {% csrf_token %}
+                            <p>Importe um mais arquivos XML</p>
+                            <input type="file" name="xmlfile">
+                            <button type="submit">Importar</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+            </div>
+        </div>
+        {% if importacoes %}
+        <table  class="table table-hover table-bordered table-sm">
+        <thead class="table-light" >
+            <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Horário</th>
+            <th scope="col" style="width: 13%;">Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for importacao in importacoes %}
+                <tr>
+                    <td scope="row">{{ importacao.id }}</td>
+                    <td scope="row">{{ importacao.registro|date:"d/m/Y H:i"}}</td>
+                    <td scope="row" style="text-align: center;">
+                        <div class="buttons">
+                            <button type="button" class="btnVisualizar btn btn-outline-primary">Visualizar
+                            </button>
+                        </div>
+                    </td>
+                <tr>
+            {% endfor %}
+            </tbody>    
+        </table>
+        {% else %}
+        <p>No polls are available.</p>
+        {% endif %}
+    </div>

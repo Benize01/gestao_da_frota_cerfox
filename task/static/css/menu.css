@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+.sidebar {
+  position: fixed;
+  background-color: #fff;
+  height: 100%;
+  width: 260px;
+  max-height: 96vh;
+  border-radius: 12px;
+  margin: 15px;
+  box-shadow: rgba(100, 100, 111, 0.35) 0px 7px 29px 0px;
+  color: #000000;
+}
+
+.sidebar .logo-details {
+  height: 65px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  margin-top: 20px;
+  padding-left: 10px;
+  cursor: auto;
+}
+
+.sidebar .logo-details .logo_name {
+  font-size: 22px;
+  color: #fff;
+  font-weight:600 ;
+  padding-left: 10px;
+}
+
+.sidebar .logo-details .logo_name .ano {
+  font-size: 12px;
+  padding-left: 10px;
+}
+
+.sidebar .nav-links {
+  height: 100%;
+  list-style: none;
+  padding: 0;
+  padding-top: 1px;
+}
+
+.sidebar .nav-links li, .logout {
+  margin: 0 10px 40px 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: rgba(37, 110, 15, 0.747);
+  display: flex;
+  border: 1px solid #288953;
+}
+
+.sidebar .nav-links li a , .logout{
+  text-decoration: none;
+  display: flex;
+  width: 100%;
+  padding: 13px 25px;
+}
+
+.sidebar .nav-links li a .link_name, .logout{
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.sidebar .nav-links li i  .logout{
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  align-items: flex-start;
+}
+
+.sidebar .nav-links li:hover {
+  background-color: white;
+  transition: all 0.5s ease;
+  border: 1px solid #288953;
+}
+ 
+.sidebar li:hover a .link_name,
+.sidebar li:hover a i{
+  transition: all 0.5s ease;
+  color: #000000;
+
+}
+
+.logout {
+  list-style: none;
+  width: 235px;
+  position: absolute;
+  top: 90%;
+  transition: all 0.5s ease;
+}
+
+
+
+.sidebar li:hover a .link_name {
+  color: #288953;
+}
+.logout:hover {
+  background-color: #fff;
+  color: #288953;
+}

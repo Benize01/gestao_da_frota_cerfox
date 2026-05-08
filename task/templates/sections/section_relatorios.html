@@ -1,0 +1,32 @@
+<div class="section_centro_de_custos" style="display: none;">
+    <h1>Centros de Custos</h1>
+    <button type="button" id="incluirCentroDeCusto" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#relatorios">
+        Cadastrar
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="relatorios" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="containerForm">
+                    <form style="background-color: white;" action="{% url 'import_view' %}" method="post" enctype="multipart/form-data">
+                        {% csrf_token %}
+                        <p>A campo de competência deve ser preenchido da seguinte forma: mmaaaa. Ex: 032023, para a competência março de 2023</p>
+                        <p>O campo de referencia deve ser preenchido da seguinte forma: primeiro dia (1 ou 2 dígitos) + último dia (2 dígitos) + mês (2 dígitos) + ano (4 dígitos)</p>
+                        {{ form.as_p }}
+                        <button type="submit">Importar</button>
+                    </form>
+                </div>
+            </div>
+            <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+        </div>
+    </div>
+</div>

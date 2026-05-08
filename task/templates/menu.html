@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/css/menu.css">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section class="sidebar">
+        <div class="menu-links">
+            <div class="logo-details">
+                <img src="CIPA-logo-FF0C076DBE-seeklogo.com.png" alt="" id="logo">
+                <span class="logo_name">CIPA <span class="ano">2021/2022</span></span>
+             </div>
+             <ul class="nav-links">
+                 <li id="link_importacao_do_combustivel">
+                     <a href="#principal">
+                         <span class="link_name">Importação do Combustível</span>
+                     </a>
+                 </li>
+                 <li id="link_cadastro_de_veiculos_e_contas">
+                     <a href="#cadastro">
+                         <span class="link_name">Cadastro de Véiculos e Contas</span>
+                     </a>
+                 </li>
+                 <li id="link_centro_de_custos">
+                    <a href="#centros_de_custos">
+                        <span class="link_name">Centros de Custos</span>
+                    </a>
+                </li>
+                <li id="link_relatorios">
+                    <a href="#relatorios_menu">
+                        <span class="link_name">Relatórios</span>
+                    </a>
+                </li>
+                 
+             </ul>
+        </div>
+        
+        <div class="logout">
+            <li id="perfil">
+                <a>
+                    <span class="link_name">Logout</span>
+                </a>
+            </li>
+        </div>
+    </section>
+<script>
+     document.addEventListener("DOMContentLoaded", function () {
+            const myModal = document.getElementById('myModal');
+            const myInput = document.getElementById('myInput');
+
+            myModal.addEventListener('shown.bs.modal', () => {
+                myInput.focus();
+            });
+        });
+</script>
+
+</body>
+</html>
